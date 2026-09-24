@@ -1,295 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Paper Renamer</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #f5f5f5;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 2rem;
-            background: white;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            min-height: 100vh;
-        }
-
-        h1 {
-            color: #2563eb;
-            margin-bottom: 0.5rem;
-            font-size: 2rem;
-        }
-
-        h2 {
-            color: #1e40af;
-            margin-top: 2rem;
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
-            border-bottom: 2px solid #e5e7eb;
-            padding-bottom: 0.5rem;
-        }
-
-        h3 {
-            color: #3b82f6;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-            font-size: 1.25rem;
-        }
-
-        p {
-            margin-bottom: 1rem;
-        }
-
-        ul, ol {
-            margin-left: 2rem;
-            margin-bottom: 1rem;
-        }
-
-        li {
-            margin-bottom: 0.5rem;
-        }
-
-        .last-updated {
-            color: #6b7280;
-            font-size: 0.9rem;
-            margin-bottom: 2rem;
-        }
-
-        .highlight-box {
-            background: #eff6ff;
-            border-left: 4px solid #3b82f6;
-            padding: 1rem;
-            margin: 1.5rem 0;
-        }
-
-        .success {
-            color: #059669;
-            font-weight: 600;
-        }
-
-        .warning {
-            color: #dc2626;
-            font-weight: 600;
-        }
-
-        code {
-            background: #f3f4f6;
-            padding: 0.2rem 0.4rem;
-            border-radius: 3px;
-            font-family: 'Courier New', monospace;
-            font-size: 0.9em;
-        }
-
-        .footer {
-            margin-top: 3rem;
-            padding-top: 2rem;
-            border-top: 1px solid #e5e7eb;
-            text-align: center;
-            color: #6b7280;
-            font-size: 0.9rem;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Renamer — Privacy Policy has moved</title>
+<link rel="canonical" href="https://paper-renamer.web.app/privacy">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://paper-renamer.web.app/privacy">
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 38rem;
+    margin: 6rem auto;
+    padding: 0 1.5rem;
+    line-height: 1.7;
+    color: #333;
+  }
+  h1 { font-size: 1.5rem; }
+  a { color: #4CAF50; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy for Paper Renamer</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> January 14, 2026</p>
-
-        <h2>Overview</h2>
-        <p>Paper Renamer ("the Extension") is a Chrome extension that automatically renames academic paper PDFs during download based on metadata extraction. This privacy policy explains what data the Extension collects, how it is used, and your privacy rights.</p>
-
-        <h2>Data Collection and Usage</h2>
-
-        <h3>Data We DO Collect</h3>
-        <p>The Extension collects and stores the following data <strong>locally on your device only</strong>:</p>
-        <ol>
-            <li><strong>User Settings</strong>
-                <ul>
-                    <li>Renaming template preferences</li>
-                    <li>Site-specific rules</li>
-                    <li>Author formatting preferences</li>
-                    <li>Title shortening options</li>
-                    <li>AI feature preferences (Pro version)</li>
-                    <li>License status (Free/Pro)</li>
-                </ul>
-            </li>
-            <li><strong>Downloaded PDF Metadata</strong>
-                <ul>
-                    <li>Paper titles, authors, publication year, journal names</li>
-                    <li>DOI, arXiv IDs</li>
-                    <li><strong>Storage:</strong> Metadata is extracted temporarily during the download process and is NOT permanently stored</li>
-                    <li><strong>Purpose:</strong> To generate meaningful filenames for downloaded PDFs</li>
-                </ul>
-            </li>
-        </ol>
-
-        <h3>Data We DO NOT Collect</h3>
-        <ul>
-            <li class="warning">❌ No Personal Information: We do not collect your name, email, or any personally identifiable information</li>
-            <li class="warning">❌ No Browsing History: We do not track which websites you visit</li>
-            <li class="warning">❌ No External Transmission: No data is sent to external servers or third parties</li>
-            <li class="warning">❌ No Analytics: We do not use Google Analytics or any tracking services</li>
-            <li class="warning">❌ No Cookies: The Extension does not use cookies</li>
-        </ul>
-
-        <h2>Data Storage</h2>
-        <p>All user settings and preferences are stored <strong>locally on your device</strong> using Chrome's <code>chrome.storage.local</code> API. This data:</p>
-        <ul>
-            <li>Remains on your device only</li>
-            <li>Is not synchronized across devices (unless you enable Chrome Sync, which is controlled by Google)</li>
-            <li>Can be cleared at any time by removing the Extension</li>
-        </ul>
-
-        <h2>Permissions Explanation</h2>
-        <p>The Extension requests the following permissions:</p>
-
-        <h3>Required Permissions</h3>
-        <ol>
-            <li><strong><code>downloads</code></strong>
-                <ul>
-                    <li><strong>Purpose:</strong> To intercept PDF downloads and rename them automatically</li>
-                    <li><strong>Usage:</strong> The Extension monitors download events to identify academic PDFs</li>
-                </ul>
-            </li>
-            <li><strong><code>storage</code></strong>
-                <ul>
-                    <li><strong>Purpose:</strong> To save your settings and preferences locally</li>
-                    <li><strong>Usage:</strong> Settings are stored on your device using <code>chrome.storage.local</code></li>
-                </ul>
-            </li>
-            <li><strong><code>tabs</code></strong>
-                <ul>
-                    <li><strong>Purpose:</strong> To extract metadata from the webpage where you're downloading the PDF</li>
-                    <li><strong>Usage:</strong> The Extension reads metadata tags (like <code>&lt;meta name="citation_title"&gt;</code>) from academic journal pages</li>
-                </ul>
-            </li>
-            <li><strong><code>scripting</code></strong>
-                <ul>
-                    <li><strong>Purpose:</strong> To inject content scripts into academic journal pages for metadata extraction</li>
-                    <li><strong>Usage:</strong> Content scripts read metadata from the page DOM (e.g., arXiv, Nature, Cell Press)</li>
-                </ul>
-            </li>
-        </ol>
-
-        <h3>Host Permissions</h3>
-        <p>The Extension requests access to specific academic websites:</p>
-        <ul>
-            <li><code>arxiv.org</code>, <code>nature.com</code>, <code>science.org</code>, <code>cell.com</code>, <code>ncbi.nlm.nih.gov</code>, <code>biorxiv.org</code>, <code>medrxiv.org</code>, <code>plos.org</code></li>
-            <li><strong>Purpose:</strong> To extract paper metadata (title, authors, year) from these sites</li>
-            <li><strong>Usage:</strong> The Extension only accesses these sites when you are actively downloading a PDF from them</li>
-            <li><strong>No Data Transmission:</strong> Metadata is processed locally; nothing is sent to external servers</li>
-        </ul>
-
-        <h2>AI Features (Pro Version - Available in Future Updates)</h2>
-
-        <h3>Current Status (v1.0.0)</h3>
-        <p>AI features are <strong>fully implemented</strong> but <strong>disabled</strong> in the initial release. They will be activated in v1.1.0+ after Chrome Web Store publication.</p>
-
-        <h3>When AI Features Are Enabled (v1.1.0+)</h3>
-        <p>The Pro version includes AI-powered features using <strong>Chrome's Built-in AI (Gemini Nano)</strong>:</p>
-        <ol>
-            <li><strong>AI Title Shortening</strong>
-                <ul>
-                    <li><strong>Purpose:</strong> Intelligently extract keywords from paper titles</li>
-                    <li><strong>Processing:</strong> 100% on-device using Chrome's Prompt API</li>
-                    <li><strong>Privacy:</strong> Paper titles are processed locally; no data is sent to external servers</li>
-                </ul>
-            </li>
-            <li><strong>AI Metadata Extraction</strong>
-                <ul>
-                    <li><strong>Purpose:</strong> Extract metadata from PDFs on unsupported sites</li>
-                    <li><strong>Processing:</strong> 100% on-device using Chrome's Prompt API with multimodal support</li>
-                    <li><strong>Privacy:</strong> PDFs are processed locally; no data is uploaded to any server</li>
-                </ul>
-            </li>
-            <li><strong>Paper Detection</strong>
-                <ul>
-                    <li><strong>Purpose:</strong> Identify whether a PDF is an academic paper (vs. contract, receipt, etc.)</li>
-                    <li><strong>Processing:</strong> 100% on-device</li>
-                    <li><strong>Privacy:</strong> Only academic papers are renamed; other PDFs keep their original names</li>
-                </ul>
-            </li>
-        </ol>
-
-        <div class="highlight-box">
-            <h3>AI Privacy Guarantee</h3>
-            <ul>
-                <li class="success">✅ On-Device Processing: All AI operations run locally using Chrome's built-in AI model (Gemini Nano)</li>
-                <li class="success">✅ No Internet Required: AI features work offline once the model is downloaded by Chrome</li>
-                <li class="success">✅ No External Servers: PDFs and metadata are NEVER sent to Google servers or any third party</li>
-                <li class="success">✅ No Data Collection: We do not collect or log AI processing results</li>
-            </ul>
-        </div>
-
-        <h2>Third-Party Services</h2>
-        <p>The Extension does <strong>NOT</strong> use any third-party services, analytics, or external APIs (except for the arXiv API for metadata fallback, which is detailed below).</p>
-
-        <h3>arXiv API</h3>
-        <ul>
-            <li><strong>Purpose:</strong> When downloading PDFs from arXiv, if metadata cannot be extracted from the page, the Extension may query the public arXiv API (<code>export.arxiv.org/api/query</code>)</li>
-            <li><strong>Data Sent:</strong> Only the arXiv ID (e.g., <code>2401.12345</code>) extracted from the URL</li>
-            <li><strong>Data Received:</strong> Paper metadata (title, authors, year) in XML format</li>
-            <li><strong>Privacy:</strong> No personal information is sent; arXiv API is publicly accessible and anonymous</li>
-        </ul>
-
-        <h2>User Rights</h2>
-        <p>You have the following rights:</p>
-        <ol>
-            <li><strong>Access Your Data:</strong> All your settings are stored locally in <code>chrome.storage.local</code> and can be viewed in the Extension's Options page</li>
-            <li><strong>Delete Your Data:</strong> Uninstalling the Extension will delete all stored settings</li>
-            <li><strong>Opt-Out:</strong> You can disable the Extension at any time via <code>chrome://extensions/</code></li>
-        </ol>
-
-        <h2>Children's Privacy</h2>
-        <p>The Extension does not knowingly collect any data from children under 13. The Extension is designed for academic researchers and does not target children.</p>
-
-        <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Changes will be posted in this document with an updated "Last Updated" date. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
-
-        <h2>Contact</h2>
-        <p>For privacy-related questions or concerns:</p>
-        <ul>
-            <li><strong>Extension Name:</strong> Paper Renamer</li>
-            <li><strong>Developer:</strong> Hiroki Alchem</li>
-        </ul>
-
-        <h2>Compliance</h2>
-        <p>This Extension complies with:</p>
-        <ul>
-            <li>Chrome Web Store Developer Program Policies</li>
-            <li>General Data Protection Regulation (GDPR)</li>
-            <li>California Consumer Privacy Act (CCPA)</li>
-        </ul>
-
-        <div class="highlight-box">
-            <h2>Summary</h2>
-            <p><strong>TL;DR</strong>:</p>
-            <ul>
-                <li class="success">✅ All data is stored <strong>locally on your device</strong></li>
-                <li class="success">✅ No personal information is collected</li>
-                <li class="success">✅ No data is sent to external servers (except arXiv API for metadata)</li>
-                <li class="success">✅ AI features (when enabled) run <strong>100% on-device</strong> using Chrome's built-in AI</li>
-                <li class="success">✅ You can delete all data by uninstalling the Extension</li>
-            </ul>
-        </div>
-
-        <div class="footer">
-            <p><strong>Paper Renamer is committed to protecting your privacy. All processing happens on your device, and we do not collect or transmit any personal data.</strong></p>
-            <p>&copy; 2026 Paper Renamer. All rights reserved.</p>
-        </div>
-    </div>
+  <h1>This privacy policy has moved</h1>
+  <p>
+    The current Paper Renamer privacy policy is at
+    <a href="https://paper-renamer.web.app/privacy">paper-renamer.web.app/privacy</a>.
+    You should be redirected there automatically.
+  </p>
+  <p>
+    The version previously published on this page is out of date and has been
+    superseded. Please refer to the current policy.
+  </p>
 </body>
 </html>
